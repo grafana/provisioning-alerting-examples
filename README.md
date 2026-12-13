@@ -6,5 +6,5 @@ This repository includes a collection of examples that will guide you through le
 1. [Using YAML files on Kubernetes deployments.](./kubernetes/)
 1. [Using Terraform and Docker Compose.](./terraform/)
 
-These practical examples are tailored for learning! Dive in and broaden your understanding with the [Provision Alerting resources documentation](https://grafana.com/docs/grafana/latest/alerting/set-up/provision-alerting-resources/). Customize the config setup of these examples to fit your specific environment. 
+These practical examples are tailored for learning! Dive in and broaden your understanding with the [Provision Alerting resources documentation](https://grafana.com/docs/grafana/latest/alerting/set-up/provision-alerting-resources/). Customize the config setup of these examples to fit your specific environment
 
