@@ -70,6 +70,9 @@ spec:
             requests:
               cpu: 250m
               memory: 750Mi
+            Limits:
+            cpu:"1"
+            memory: 1Gi
           volumeMounts:
             - mountPath: /etc/grafana/provisioning
               name: provisioning-pv
